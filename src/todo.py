@@ -8,3 +8,10 @@ def list_tasks(filepath=data/tasks.txt):
                 print(f"{i}. {line.strip()}")
     except FileNotFoundError:
         print("No tasks found.")
+def mark_done(index, filepath=data/tasks.txt):
+    with open(filepath, r) as f:
+        tasks = f.readlines()
+    if 0 <= index < len(tasks):
+        tasks[index] = tasks[index].replace("[ ]", "[x]")
+        with open(filepath, w) as f:
+            f.writelines(tasks)
