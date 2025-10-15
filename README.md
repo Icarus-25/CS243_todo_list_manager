@@ -27,7 +27,7 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 ## Usage
 Run the project from the root.
 ```
-python src/todo.py
+python src/todo.py # Using GitBash: winpty python src/todo.py
 ```
 
 Then follow the interactive menu:
