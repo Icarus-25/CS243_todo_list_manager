@@ -8,7 +8,8 @@ Later, I connected the local repo to GitHub using `git remote add origin` and pu
 
 ## Commit History Summary
 ```
-7ebe9b3 (HEAD -> master, origin/master) Update README.md on how to run project on GitBash
+6362cb7 (HEAD -> master, origin/master) Add git_workflow.md file for documentation
+7ebe9b3 Update README.md on how to run project on GitBash
 c09b92f Update the README.md with more details about the project
 1864f85 Fix user menu to display options correctly
 bf37412 Stop tracking tasks.txt; now correctly being ignored via .gitignore
