@@ -15,3 +15,10 @@ def mark_done(index, filepath=data/tasks.txt):
         tasks[index] = tasks[index].replace("[ ]", "[x]")
         with open(filepath, w) as f:
             f.writelines(tasks)
+def delete_task(index, filepath=data/tasks.txt):
+    with open(filepath, r) as f:
+        tasks = f.readlines()
+    if 0 <= index < len(tasks):
+        del tasks[index]
+        with open(filepath, w) as f:
+            f.writelines(tasks)
