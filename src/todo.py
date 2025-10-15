@@ -22,3 +22,17 @@ def delete_task(index, filepath='data/tasks.txt'):
         del tasks[index]
         with open(filepath, 'w') as f:
             f.writelines(tasks)
+if __name__ == "__main__":
+    while True:
+        print("\n1. Add  \n2. View  \n3. Done  \n4. Delete  \n5. Exit")
+        choice = input("What would you like to do now? Select an option: ")
+        if choice == '1':
+            add_task(input("Enter task: "))
+        elif choice == '2':
+            list_tasks()
+        elif choice == '3':
+            mark_done(int(input("Task number to mark done: ")) - 1)
+        elif choice == '4':
+            delete_task(int(input("Task number to delete: ")) - 1)
+        elif choice == '5':
+            break
