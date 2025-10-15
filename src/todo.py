@@ -31,7 +31,7 @@ def delete_task(index, filepath='data/tasks.txt'):
             f.writelines(tasks)
 if __name__ == "__main__":
     while True:
-        print("\n1. Add  2. View  3. Mark Done  4. Mark Not Done  5.Delete  5. Exit")
+        print("\n1. Add  2. View  3. Mark Done  4. Mark Not Done  5.Delete  6. Exit")
         choice = input("What would you like to do now? Select an option: ")
         if choice == '1':
             add_task(input("Enter task: "))
