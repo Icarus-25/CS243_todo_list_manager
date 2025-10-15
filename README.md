@@ -1,0 +1,1 @@
+'This project is a command-line To-Do List Manager built in Python. It allows users to add, view, mark, and delete tasks while storing them in a simple text file for persistence. Designed for clarity and modularity, it's a great foundation for learning file handling, scripting, and project organization.
